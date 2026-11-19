@@ -1,0 +1,6 @@
+samples=11
+max sampled RSS=1.262 GiB
+max process HWM=1.263 GiB
+max DMA-BUF allocation=1.647 GiB
+max sampled RSS + DMA-BUF - DMA-BUF RSS=2.905 GiB
+Owned estimate excludes unmapped file cache and driver-only allocations. Sampling is not an exact hard-limit proof.
